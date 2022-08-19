@@ -70,7 +70,7 @@ For example if you wanted beauty adjective, you would write `_adj-beauty_` in yo
 
 ## Terminology Keys
 
-### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Adjective Types
+### Adjective Types
    - `_adj-architecture_` - A list of architectural adjectives and styles
    - `_adj-beauty_` - A list of beauty adjectives for people (maybe things?)
    - `_adj-general_` - A list of general adjectives for people/things.
